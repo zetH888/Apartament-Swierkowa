@@ -1,0 +1,55 @@
+.glass-panel {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 8px 32px 0 rgba(20, 58, 46, 0.1);
+}
+
+.glass-dark {
+    background: rgba(20, 58, 46, 0.6);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+}
+
+.gradient-bg {
+    background: linear-gradient(135deg, #f2eee8 0%, #d5e7db 50%, #ecfef2 100%);
+}
+
+.blob-1 {
+    position: absolute;
+    top: 10%;
+    left: -10%;
+    width: 50vw;
+    height: 50vw;
+    background: radial-gradient(circle, rgba(212, 182, 123, 0.15) 0%, rgba(212, 182, 123, 0) 70%);
+    border-radius: 50%;
+    z-index: -1;
+    filter: blur(40px);
+}
+
+.blob-2 {
+    position: absolute;
+    bottom: -10%;
+    right: -10%;
+    width: 60vw;
+    height: 60vw;
+    background: radial-gradient(circle, rgba(20, 58, 46, 0.1) 0%, rgba(20,  58, 46, 0) 70%);
+    border-radius: 50%;
+    z-index: -1;
+    filter: blur(60px);
+}
+
+.blob-3 {
+    position: absolute;
+    top: 40%;
+    right: 10%;
+    width: 40vw;
+    height: 40vw;
+    background: radial-gradient(circle, rgba(158, 209, 189, 0.2) 0%, rgba(158, 209, 189, 0) 70%);
+    border-radius: 50%;
+    z-index: -1;
+    filter: blur(50px);
+}
