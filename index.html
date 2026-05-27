@@ -5,7 +5,21 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Apartament Świerkowa - Twój prywatny azyl w Lidzbarku</title>
+    <title>Apartament Świerkowa – Lidzbark | Komfortowe noclegi w Lidzbarku</title>
+    <meta name="description"
+        content="Apartament Świerkowa – Lidzbark to komfortowe noclegi w Lidzbarku dla rodzin z dziećmi, grup przyjaciół i par. 3 sypialnie, pełne wyposażenie oraz nocleg z dużym ogrodem i grillem. Sprawdź dostępność i zarezerwuj bezpiecznie na Booking.com." />
+    <meta property="og:title" content="Apartament Świerkowa – Lidzbark" />
+    <meta property="og:description"
+        content="Komfortowe noclegi w Lidzbarku: 3 sypialnie, pełne wyposażenie, prywatność oraz nocleg z dużym ogrodem i grillem. Zarezerwuj bezpiecznie na Booking.com." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:image" content="images/472199044.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#143a2e" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23143a2e'/%3E%3Ctext x='50' y='63' font-size='56' text-anchor='middle' fill='white' font-family='Arial'%3EA%3C/text%3E%3C/svg%3E" />
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <link
         href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap"
@@ -18,11 +32,13 @@
 </head>
 
 <body class="gradient-bg text-on-surface font-body-md antialiased overflow-x-hidden relative min-h-screen">
-    <div class="blob-1"></div>
-    <div class="blob-2"></div>
-    <div class="blob-3"></div>
+    <div class="fixed inset-0 overflow-hidden pointer-events-none -z-10">
+        <div class="blob-1"></div>
+        <div class="blob-2"></div>
+        <div class="blob-3"></div>
+    </div>
     <!-- TopNavBar -->
-    <nav class="fixed top-4 w-[calc(100%-2rem)] left-4 md:w-[calc(100%-4rem)] md:left-8 z-50 glass-panel rounded-full transition-all duration-300"
+    <nav class="fixed top-4 w-[calc(100%-2rem)] left-4 md:w-[calc(100%-4rem)] md:left-8 z-50 bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md rounded-full transition-all duration-300"
         id="mainNav">
         <div class="flex justify-between items-center px-6 md:px-8 py-4 max-w-container-max mx-auto">
             <a class="font-headline-md text-headline-md font-bold text-spruce-dark" href="#">
@@ -32,265 +48,409 @@
                 <a class="text-spruce-dark font-semibold relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-0.5 after:bg-gold-shimmer hover:text-gold-shimmer transition-colors duration-300 font-label-lg text-label-lg"
                     href="#apartament">Apartament</a>
                 <a class="text-spruce-dark/70 hover:text-gold-shimmer transition-colors duration-300 font-label-lg text-label-lg"
-                    href="#ogrod">Ogród</a>
+                    href="#ogrod">Ogród i grill</a>
                 <a class="text-spruce-dark/70 hover:text-gold-shimmer transition-colors duration-300 font-label-lg text-label-lg"
                     href="#udogodnienia">Udogodnienia</a>
                 <a class="text-spruce-dark/70 hover:text-gold-shimmer transition-colors duration-300 font-label-lg text-label-lg"
                     href="#opinie">Opinie</a>
             </div>
             <a class="hidden md:inline-flex items-center justify-center px-6 py-2.5 border border-spruce-dark/30 text-spruce-dark font-label-lg text-label-lg rounded-full hover:bg-spruce-dark hover:text-white transition-all duration-300 bg-white/50 backdrop-blur-sm"
-                href="https://www.booking.com/hotel/pl/swierkowa-27.pl.html" target="_blank">
-                Zarezerwuj
+                href="https://www.booking.com/hotel/pl/swierkowa-27.pl.html" target="_blank" rel="noopener noreferrer">
+                Zarezerwuj na Booking.com
             </a>
-            <button class="md:hidden text-spruce-dark p-2 bg-white/50 rounded-full backdrop-blur-sm">
+            <button class="md:hidden text-spruce-dark p-2 bg-white/50 rounded-full backdrop-blur-sm" type="button"
+                id="mobileMenuButton" aria-controls="mobileMenu" aria-expanded="false" aria-label="Otwórz menu">
                 <span class="material-symbols-outlined" style="font-size: 24px;">menu</span>
             </button>
         </div>
     </nav>
+    <div class="fixed inset-0 z-50 hidden md:hidden bg-white/70 backdrop-blur-xl" id="mobileMenu" aria-hidden="true">
+        <div class="h-full w-full flex items-start justify-center px-4 pt-24 pb-10">
+            <div class="w-full max-w-md bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md rounded-3xl p-6"
+                id="mobileMenuPanel">
+                <div class="flex items-center justify-between">
+                    <div class="font-headline-md text-headline-md font-bold text-spruce-dark">
+                        Apartament Świerkowa
+                    </div>
+                    <button class="text-spruce-dark p-2 bg-white/50 rounded-full backdrop-blur-sm" type="button"
+                        id="mobileMenuCloseButton" aria-label="Zamknij menu">
+                        <span class="material-symbols-outlined" style="font-size: 24px;">close</span>
+                    </button>
+                </div>
+                <div class="flex flex-col gap-4 mt-6">
+                    <a class="text-spruce-dark font-semibold font-label-lg text-label-lg" href="#apartament">Apartament</a>
+                    <a class="text-spruce-dark/70 hover:text-gold-shimmer transition-colors duration-300 font-label-lg text-label-lg"
+                        href="#ogrod">Ogród i grill</a>
+                    <a class="text-spruce-dark/70 hover:text-gold-shimmer transition-colors duration-300 font-label-lg text-label-lg"
+                        href="#udogodnienia">Udogodnienia</a>
+                    <a class="text-spruce-dark/70 hover:text-gold-shimmer transition-colors duration-300 font-label-lg text-label-lg"
+                        href="#opinie">Opinie</a>
+                    <a class="inline-flex items-center justify-center px-6 py-3 border border-spruce-dark/30 text-spruce-dark font-label-lg text-label-lg rounded-full hover:bg-spruce-dark hover:text-white transition-all duration-300 bg-white/50 backdrop-blur-sm"
+                        href="https://www.booking.com/hotel/pl/swierkowa-27.pl.html" target="_blank"
+                        rel="noopener noreferrer">
+                        Zarezerwuj na Booking.com
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <main class="px-4 md:px-0">
     <!-- Hero Section -->
-    <section class="pt-40 pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto relative"
-        id="apartament">
-        <div class="flex flex-col md:flex-row items-center gap-gutter relative z-10">
-            <div class="w-full md:w-5/12 space-y-8 glass-panel p-8 md:p-12 rounded-3xl z-20 md:-mr-16 relative">
+    <section class="pt-32 md:pt-40 pb-20 md:pb-section-gap max-w-container-max mx-auto relative" id="apartament">
+        <img alt="Wejście do apartamentu"
+            class="absolute inset-x-0 top-0 w-full h-[450px] object-cover rounded-3xl z-0 md:hidden"
+            decoding="async" src="images/472199044.jpg" />
+        <div class="relative z-10 md:flex md:flex-row md:items-center md:gap-gutter md:px-margin-desktop">
+            <div class="w-full md:w-5/12 space-y-8 bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md p-8 md:p-12 rounded-3xl relative z-10 mt-[250px] md:mt-0 md:-mr-16">
                 <h1
                     class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-xl md:text-headline-xl text-spruce-dark leading-tight">
                     Twój prywatny azyl w Lidzbarku
                 </h1>
                 <p class="font-body-lg text-body-lg text-spruce-dark/80 max-w-lg">
-                    Odkryj przestrzeń stworzoną do odpoczynku. 3 komfortowe sypialnie, gigantyczny prywatny ogród z
-                    grillem i pełne wyposażenie na wyłączność dla rodzin, grup i par.
+                    Komfortowe noclegi w Lidzbarku, w których znajdziesz 3 sypialnie, pełne wyposażenie i swobodę na
+                    wyłączność. To przestrzeń stworzona z myślą o komfortowym wypoczynku dla rodzin z dziećmi, grup
+                    przyjaciół oraz par szukających prywatności.
                 </p>
                 <div class="pt-4">
                     <a class="inline-block glass-dark text-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-spruce-dark/90 transition-all duration-300 hover:scale-105"
-                        href="https://www.booking.com/hotel/pl/swierkowa-27.pl.html" target="_blank">
-                        Sprawdź dostępność
+                        href="https://www.booking.com/hotel/pl/swierkowa-27.pl.html" target="_blank"
+                        rel="noopener noreferrer">
+                        Sprawdź dostępność i zarezerwuj na Booking.com
                     </a>
                 </div>
             </div>
-            <div class="w-full md:w-8/12 mt-8 md:mt-0 z-10">
-                <div class="relative w-full aspect-[4/3] rounded-[2rem] overflow-hidden shadow-2xl">
-                    <img alt="Beautiful garden view" class="object-cover w-full h-full"
-                        data-alt="A lush, expansive green garden of a modern vacation home, viewed from a beautifully styled wooden terrace. The scene is bathed in warm, soft sunlight typical of a serene summer afternoon. The styling is natural eco-luxury, featuring crisp green grass contrasting with elegant, minimalist outdoor furniture. The overall mood is peaceful, private, and inviting, set against a pristine, light-mode background aesthetic."
-                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6XZilniCTb4m4Lxu4THcMyIUTj5o3ucfYJINpPu0mRBe_iJmPJGLvUn3X5YKEz6xfQIga1A62RNb8XvWMrRr9sm3QdzyqHnZzXUY2imushTJBzIzWhDioIYi9xjPhMebOTE-8Zg92bbSmKF0dV9UT7HKjhpCLIx7orWyYiom8MYyEbJQyy4Q_ikTtwfSt1NXKXF-6WwRor5piA1iYsiqvt_qHkzz0DyeRGNTLVCv2HfKvi4BvpQk6FAbM6uqXUgKMwbXOYxgFtaI" />
+            <div class="hidden md:block w-full md:w-8/12 mt-8 md:mt-0 z-10">
+                <div class="relative w-full aspect-[4/3] rounded-[2rem] overflow-hidden shadow-2xl group">
+                    <img alt="Wejście do apartamentu"
+                        class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
+                        decoding="async" src="images/472199044.jpg" />
                     <div class="absolute inset-0 bg-gradient-to-t from-spruce-dark/30 to-transparent"></div>
                 </div>
             </div>
         </div>
     </section>
     <!-- Trust Ribbon -->
-    <section class="py-8 relative z-10">
-        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
-            <div class="glass-panel rounded-2xl p-6 md:p-8">
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-                    <div class="flex flex-col items-center gap-3">
-                        <div class="w-12 h-12 rounded-full bg-white/60 flex items-center justify-center shadow-sm">
-                            <span class="material-symbols-outlined text-gold-shimmer"
-                                style="font-size: 28px;">star</span>
-                        </div>
-                        <span
-                            class="font-label-sm text-label-sm text-spruce-dark/80 uppercase tracking-widest font-semibold">9.2/10
-                            na Booking</span>
+    <section class="py-10 md:py-8 relative z-10 mt-10 md:mt-0">
+        <div class="max-w-container-max mx-auto">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 px-0 md:px-margin-desktop text-center">
+                <div
+                    class="bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md rounded-2xl p-5 md:p-8 flex flex-col items-center gap-3">
+                    <div class="w-12 h-12 rounded-full bg-white/60 flex items-center justify-center shadow-sm">
+                        <span class="material-symbols-outlined text-gold-shimmer" style="font-size: 28px;">star</span>
                     </div>
-                    <div class="flex flex-col items-center gap-3">
-                        <div class="w-12 h-12 rounded-full bg-white/60 flex items-center justify-center shadow-sm">
-                            <span class="material-symbols-outlined text-spruce-dark"
-                                style="font-size: 28px;">security</span>
-                        </div>
-                        <span
-                            class="font-label-sm text-label-sm text-spruce-dark/80 uppercase tracking-widest font-semibold">100%
-                            Prywatności</span>
+                    <span
+                        class="font-label-sm text-label-sm text-spruce-dark/80 uppercase tracking-widest font-semibold">Wysoka
+                        ocena na Booking.com</span>
+                </div>
+                <div
+                    class="bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md rounded-2xl p-5 md:p-8 flex flex-col items-center gap-3">
+                    <div class="w-12 h-12 rounded-full bg-white/60 flex items-center justify-center shadow-sm">
+                        <span class="material-symbols-outlined text-spruce-dark" style="font-size: 28px;">security</span>
                     </div>
-                    <div class="flex flex-col items-center gap-3">
-                        <div class="w-12 h-12 rounded-full bg-white/60 flex items-center justify-center shadow-sm">
-                            <span class="material-symbols-outlined text-spruce-dark"
-                                style="font-size: 28px;">cleaning_services</span>
-                        </div>
-                        <span
-                            class="font-label-sm text-label-sm text-spruce-dark/80 uppercase tracking-widest font-semibold">Nienaganna
-                            czystość</span>
+                    <span
+                        class="font-label-sm text-label-sm text-spruce-dark/80 uppercase tracking-widest font-semibold">Prywatność
+                        na wyłączność</span>
+                </div>
+                <div
+                    class="bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md rounded-2xl p-5 md:p-8 flex flex-col items-center gap-3">
+                    <div class="w-12 h-12 rounded-full bg-white/60 flex items-center justify-center shadow-sm">
+                        <span class="material-symbols-outlined text-spruce-dark"
+                            style="font-size: 28px;">cleaning_services</span>
                     </div>
-                    <div class="flex flex-col items-center gap-3">
-                        <div class="w-12 h-12 rounded-full bg-white/60 flex items-center justify-center shadow-sm">
-                            <span class="material-symbols-outlined text-spruce-dark"
-                                style="font-size: 28px;">local_parking</span>
-                        </div>
-                        <span
-                            class="font-label-sm text-label-sm text-spruce-dark/80 uppercase tracking-widest font-semibold">Bezpłatny
-                            parking</span>
+                    <span
+                        class="font-label-sm text-label-sm text-spruce-dark/80 uppercase tracking-widest font-semibold">Czysto
+                        i komfortowo</span>
+                </div>
+                <div
+                    class="bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md rounded-2xl p-5 md:p-8 flex flex-col items-center gap-3">
+                    <div class="w-12 h-12 rounded-full bg-white/60 flex items-center justify-center shadow-sm">
+                        <span class="material-symbols-outlined text-spruce-dark"
+                            style="font-size: 28px;">local_parking</span>
                     </div>
+                    <span
+                        class="font-label-sm text-label-sm text-spruce-dark/80 uppercase tracking-widest font-semibold">Bezpłatny
+                        parking</span>
                 </div>
             </div>
         </div>
     </section>
     <!-- Feature Showcase -->
     <section
-        class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto space-y-32 relative z-10"
+        class="py-24 md:py-section-gap max-w-container-max mx-auto md:px-margin-desktop space-y-24 md:space-y-32 relative z-10"
         id="udogodnienia">
         <!-- Block 1 -->
-        <div class="flex flex-col md:flex-row items-center gap-8 md:gap-0 relative">
-            <div class="w-full md:w-7/12 order-2 md:order-1 z-10">
-                <div class="relative w-full aspect-square rounded-[2rem] overflow-hidden shadow-xl">
-                    <img alt="Comfortable bedroom" class="object-cover w-full h-full"
-                        data-alt="A modern, minimalist bedroom interior bathed in soft, natural morning light. The room features a large, comfortable bed with crisp white linens and subtle spruce green accent pillows. The walls are a warm sand color, contributing to a calm, high-end hospitality atmosphere. The setting feels serene, intimate, and perfectly aligned with an eco-luxury aesthetic."
-                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlfhEpJJXo8LSR0BOr5Df_7-pmPOfCQFUorUvkcctkdQNcQE6R_Jftfqq3upT-wZEtLcY5NH8or1cXulAjnbjSMk-3iC8Fc5FvkERw-h5lt1bc6wysJ56J9FbJaluy9KLtV6JZgTEaOw8B6ZM6M0w4ksUblh6QujWgXrl9bn1EcqJlIBVGr2dumOGX3S4UIrkEC-o6SaLJhSkp5AZ-i9kZ_3GMAkZCGVWE2kd6ksULQ_xtU07PH4tHYeaAc3vcbmzEtN-DZ7hwz_I" />
+        <div class="relative md:flex md:flex-row md:items-center md:gap-0">
+            <div class="w-full md:w-7/12">
+                <div class="relative w-full h-[350px] md:h-auto md:aspect-square rounded-3xl overflow-hidden shadow-xl group">
+                    <img alt="Sypialnia"
+                        class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
+                        loading="lazy" decoding="async" src="images/472199058.jpg" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-spruce-dark/30 to-transparent"></div>
                 </div>
             </div>
-            <div class="w-full md:w-6/12 order-1 md:order-2 z-20 md:-ml-16 glass-panel p-10 md:p-14 rounded-3xl">
+            <div class="w-full md:w-6/12 bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md p-10 md:p-14 rounded-3xl relative z-10 -mt-20 md:mt-0 md:-ml-16">
                 <h2
                     class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-spruce-dark mb-6">
                     Przestrzeń i Komfort
                 </h2>
                 <p class="font-body-lg text-body-lg text-spruce-dark/80">
                     3 niezależne sypialnie z wygodnymi łóżkami, przestronny salon i nowoczesna łazienka. Idealne
-                    rozwiązanie zarówno na romantyczny weekend we dwoje, jak i wspólny wyjazd z rodziną lub
-                    przyjaciółmi.
+                    rozwiązanie na romantyczny weekend we dwoje, rodzinny wyjazd z dziećmi lub wspólny pobyt paczki
+                    znajomych.
                 </p>
             </div>
         </div>
         <!-- Block 2 -->
-        <div class="flex flex-col md:flex-row items-center gap-8 md:gap-0 relative">
-            <div class="w-full md:w-6/12 z-20 md:-mr-16 glass-panel p-10 md:p-14 rounded-3xl">
+        <div class="relative md:flex md:flex-row-reverse md:items-center md:gap-0">
+            <div class="w-full md:w-7/12">
+                <div class="relative w-full h-[350px] md:h-auto md:aspect-square rounded-3xl overflow-hidden shadow-xl group">
+                    <img alt="Kuchnia"
+                        class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
+                        loading="lazy" decoding="async" src="images/486529750.jpg" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-spruce-dark/30 to-transparent"></div>
+                </div>
+            </div>
+            <div class="w-full md:w-6/12 bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md p-10 md:p-14 rounded-3xl relative z-10 -mt-20 md:mt-0 md:-mr-16">
                 <h2
                     class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-spruce-dark mb-6">
                     Domowe Wyposażenie
                 </h2>
                 <p class="font-body-lg text-body-lg text-spruce-dark/80">
                     W pełni wyposażona kuchnia (płyta kuchenna, zmywarka, lodówka, kuchenka mikrofalowa, czajnik oraz
-                    komplet naczyń). Przygotuj ulubione posiłki dokładnie tak, jak lubisz.
+                    komplet naczyń). Przygotuj posiłki dla całej rodziny lub wspólne śniadanie ze znajomymi dokładnie
+                    tak, jak lubisz.
                 </p>
-            </div>
-            <div class="w-full md:w-7/12 z-10">
-                <div class="relative w-full aspect-[3/4] md:aspect-square rounded-[2rem] overflow-hidden shadow-xl">
-                    <img alt="Modern kitchen interior" class="object-cover w-full h-full"
-                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoY8woUT_ZofGixp8RbDFWymbzDPQYCFBganOXlzkwfL-lrZ0SMPQT5yfz2RylP1gut9RtsjvLJ-rf91STo198kT3QiumRw9KI-HXniW8UgIsaVIZQUPmQJWyPmHJ6jNmqCXhFmWjRKClHvsjP6FEEu3YIZMQa3CGj4VmDpQvP_bmdHp7FqkbwrQVaeQ8gQnLZK4mcP1pQQnUM-DcA1LmxCk2eWF8_eG2OxNsJCPgKCvbxvXLY8K8yA-O-v7Ud9aHkTioi1Li55GY" />
-                </div>
             </div>
         </div>
     </section>
     <!-- Garden Highlight -->
-    <section class="py-section-gap relative z-10" id="ogrod">
-        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
-            <div class="text-center max-w-3xl mx-auto mb-16 space-y-6 glass-panel p-10 rounded-3xl inline-block w-full">
-                <h2
-                    class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-spruce-dark">
-                    Ogród, w którym czas płynie wolniej
-                </h2>
-                <p class="font-body-lg text-body-lg text-spruce-dark/80">
-                    Ponadprzeciętnie duża, zielona przestrzeń ogrodowa oddana wyłącznie do Twojej dyspozycji. Zrelaksuj
-                    się na przestronnym tarasie, zorganizuj niezapomniany wieczór przy profesjonalnym grillu i ciesz się
-                    niezakłóconym spokojem.
-                </p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 h-[600px]">
-                <div class="md:col-span-2 h-full rounded-[2rem] overflow-hidden shadow-xl relative group">
-                    <img alt="Large garden area"
+    <section class="py-24 md:py-section-gap relative z-10" id="ogrod">
+        <div class="max-w-container-max mx-auto md:px-margin-desktop">
+            <div class="md:hidden relative">
+                <div class="relative w-full h-[350px] rounded-3xl overflow-hidden shadow-xl group">
+                    <img alt="Taras z miejscem do siedzenia i grillem"
                         class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
-                        data-alt="A wide, sweeping view of an expansive, perfectly manicured green lawn belonging to a luxury vacation home. Soft, dappled sunlight filters through mature trees, creating a peaceful, secluded atmosphere. A modern barbecue setup and elegant outdoor seating are subtly visible in the background, reinforcing the eco-luxury, private sanctuary theme. The lighting is bright and inviting."
-                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuB25mPGaULyZMqmti8-JnFhbOA71wBIlQBuQQ5XMNV2xxceK49c3lno4WZ4DKDUlm8ul7qfcNcXd_4KX8Em5V5riRzdJ192RxsIcWuXZFJHOH3V-s7auF1gDZILYYCTGAU1_jdPy35OK2KCygaxF5wuef7wi4tOvL445BI3YKUPuX6Iepuut3YY5hPIyPCqIwIUxTuGGgD99YAGjF3eM3uG4fI4dP1R3j4Z48qdKL2nqNYHURA08ansAlXluiFgg_ICAdb3rphhTa0" />
-                    <div
-                        class="absolute inset-0 bg-gradient-to-t from-spruce-dark/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                    </div>
+                        loading="lazy" decoding="async" src="images/471975391.jpg" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-spruce-dark/30 to-transparent"></div>
                 </div>
-                <div class="grid grid-rows-2 gap-6 h-full">
-                    <div class="rounded-[2rem] overflow-hidden shadow-lg relative group">
-                        <img alt="Outdoor dining"
+                <div
+                    class="bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md p-10 rounded-3xl relative z-10 -mt-20">
+                    <h2
+                        class="font-headline-lg-mobile text-headline-lg-mobile text-spruce-dark text-center">
+                        Ogród, taras i grill
+                    </h2>
+                    <p class="font-body-lg text-body-lg text-spruce-dark/80 text-center mt-6">
+                        Jeśli marzy Ci się nocleg z dużym ogrodem i grillem, jesteś w dobrym miejscu. Odpocznij na
+                        tarasie, zorganizuj wieczór przy grillu i złap oddech w prywatnej przestrzeni na świeżym
+                        powietrzu.
+                    </p>
+                </div>
+            </div>
+
+            <div class="hidden md:block">
+                <div
+                    class="text-center max-w-3xl mx-auto mb-16 space-y-6 bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md p-10 rounded-3xl">
+                    <h2
+                        class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-spruce-dark">
+                        Ogród, taras i grill
+                    </h2>
+                    <p class="font-body-lg text-body-lg text-spruce-dark/80">
+                        Jeśli marzy Ci się nocleg z dużym ogrodem i grillem, jesteś w dobrym miejscu. Odpocznij na tarasie,
+                        zorganizuj wieczór przy grillu i złap oddech w prywatnej przestrzeni na świeżym powietrzu.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 h-[600px]">
+                    <div class="md:col-span-2 h-full rounded-[2rem] overflow-hidden shadow-xl relative group">
+                        <img alt="Taras z miejscem do siedzenia i grillem"
                             class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
-                            data-alt="A close-up shot of a stylish outdoor dining table set on a wooden terrace, surrounded by lush greenery. The table is made of warm wood with minimalist tableware, reflecting high-end hospitality. The natural sunlight creates a warm sand glow, highlighting the peaceful and inviting nature of this private outdoor space."
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdaWctDf1jY3n1utiiQzLzr2d7XbNkPgCbSD_4fYjw8akx6azqFMpwWqNcxvWR9OL5LmeuAXmo6QCuZPvaedNx9wCLnIl811hEqIt3mYbsxFCuFN7dijYCbJufnLDvH3QuoURcFAET1wHYcBMNFYoi6hdwNR07uHnCSf0e20nMAXBykBQERPTDK-eaQZxb7htbGEMn1qTtP7WUB7asI1WfeVok663gT2-Qs4fCDN_U9tHpp_gZ7o4Xss15SqWh9ekt0glKE-SHq0o" />
+                            loading="lazy" decoding="async" src="images/471975391.jpg" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-spruce-dark/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
                     </div>
-                    <div class="rounded-[2rem] overflow-hidden shadow-lg relative group">
-                        <img alt="Barbecue area"
-                            class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
-                            data-alt="A premium outdoor barbecue grill situated on a clean, modern patio next to a vibrant green garden. The setting is bright and sunny, implying a perfect summer afternoon gathering. The surrounding environment features subtle natural wood and stone textures, maintaining the sophisticated, eco-luxury aesthetic of the property."
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhI3tkxdM08eONlH_bsAUJoEvJKqNxpS-eGEmYv1m8hnKCdMPrRKr7f2AdUKCvfpvzmeGWYH8HmwxFPw3UWzEOxns4vgd2cPu6fBBH2nNh5vootoSbVjELL1Tn8XAC-yJpjrUKCoGZlmV-WFXVBYpRt0N8BiYrqYbrkk_mICkY-Yxn5KsGDJPWm2QT-Cg4jpCb6oM-jvZiAfVbpsb5a_0grZf8sSZANX-ROCqNmf1aFo0IRLEh01PusSTJl0SS04U698iqXRy5h6g" />
+                    <div class="grid grid-rows-2 gap-6 h-full">
+                        <div class="rounded-[2rem] overflow-hidden shadow-lg relative group">
+                            <img alt="Stół jadalniany"
+                                class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
+                                loading="lazy" decoding="async" src="images/471975389.jpg" />
+                        </div>
+                        <div class="rounded-[2rem] overflow-hidden shadow-lg relative group">
+                            <img alt="Łazienka"
+                                class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
+                                loading="lazy" decoding="async" src="images/471975423.jpg" />
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
     <!-- Testimonials -->
-    <section class="py-section-gap px-margin-mobile md:px-margin-desktop relative z-10" id="opinie">
-        <div class="max-w-container-max mx-auto">
-            <div class="glass-panel p-8 md:p-16 rounded-[3rem]">
-                <h2 class="font-headline-md text-headline-md text-center text-spruce-dark mb-16">Co mówią nasi goście
-                </h2>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <!-- Card 1 -->
-                    <div
-                        class="bg-white/40 p-8 rounded-3xl border border-white/50 flex flex-col justify-between hover:-translate-y-2 transition-transform duration-300">
-                        <div class="space-y-6">
-                            <div class="flex text-gold-shimmer">
-                                <span class="material-symbols-outlined"
-                                    style="font-variation-settings: 'FILL' 1;">star</span>
-                                <span class="material-symbols-outlined"
-                                    style="font-variation-settings: 'FILL' 1;">star</span>
-                                <span class="material-symbols-outlined"
-                                    style="font-variation-settings: 'FILL' 1;">star</span>
-                                <span class="material-symbols-outlined"
-                                    style="font-variation-settings: 'FILL' 1;">star</span>
-                                <span class="material-symbols-outlined"
-                                    style="font-variation-settings: 'FILL' 1;">star</span>
+    <section class="py-24 md:py-section-gap relative z-10" id="opinie">
+        <div class="max-w-container-max mx-auto md:px-margin-desktop">
+            <div class="md:hidden relative">
+                <div class="relative w-full h-[350px] rounded-3xl overflow-hidden shadow-xl group">
+                    <img alt="Wnętrze apartamentu"
+                        class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
+                        loading="lazy" decoding="async" src="images/471975399.jpg" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-spruce-dark/30 to-transparent"></div>
+                </div>
+                <div
+                    class="bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md rounded-[3rem] p-8 relative z-10 -mt-20">
+                    <h2 class="font-headline-md text-headline-md text-center text-spruce-dark mb-10">
+                        Co mówią nasi goście
+                    </h2>
+                    <div class="grid grid-cols-1 gap-4">
+                        <div
+                            class="bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md p-8 rounded-3xl flex flex-col justify-between transition-transform duration-300">
+                            <div class="space-y-6">
+                                <div class="flex text-gold-shimmer">
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                </div>
+                                <p class="font-body-md text-body-md text-spruce-dark/80 italic leading-relaxed">
+                                    "Spory apartament bo z trzema sypialniami. Bardzo duży ogród z grillem, taras ze
+                                    stolikiem i krzesłami. Kuchnia wyposażona we wszystko co potrzebne."
+                                </p>
                             </div>
-                            <p class="font-body-md text-body-md text-spruce-dark/80 italic leading-relaxed">
-                                "Spory apartament bo z trzema sypialniami. Bardzo duży ogród z grillem, taras ze
-                                stolikiem i krzesłami. Kuchnia wyposażona we wszystko co potrzebne."
-                            </p>
+                            <p class="font-label-lg text-label-lg text-spruce-dark mt-8 font-semibold">– Krzysztof</p>
                         </div>
-                        <p class="font-label-lg text-label-lg text-spruce-dark mt-8 font-semibold">– Krzysztof</p>
+                        <div
+                            class="bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md p-8 rounded-3xl flex flex-col justify-between transition-transform duration-300">
+                            <div class="space-y-6">
+                                <div class="flex text-gold-shimmer">
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                </div>
+                                <p class="font-body-md text-body-md text-spruce-dark/80 italic leading-relaxed">
+                                    "Czystość na najwyższym poziomie, bezkontaktowe zameldowanie i genialny kontakt z
+                                    gospodarzem. Cisza, spokój i pełna prywatność."
+                                </p>
+                            </div>
+                            <p class="font-label-lg text-label-lg text-spruce-dark mt-8 font-semibold">– Anna</p>
+                        </div>
+                        <div
+                            class="bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md p-8 rounded-3xl flex flex-col justify-between transition-transform duration-300">
+                            <div class="space-y-6">
+                                <div class="flex text-gold-shimmer">
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                </div>
+                                <p class="font-body-md text-body-md text-spruce-dark/80 italic leading-relaxed">
+                                    "Doskonałe miejsce dla rodzin z dziećmi oraz grup znajomych. Ogród robi ogromne
+                                    wrażenie, a wnętrze jest bardzo przytulne i nowoczesne."
+                                </p>
+                            </div>
+                            <p class="font-label-lg text-label-lg text-spruce-dark mt-8 font-semibold">– Michał</p>
+                        </div>
                     </div>
-                    <!-- Card 2 -->
-                    <div
-                        class="bg-white/40 p-8 rounded-3xl border border-white/50 flex flex-col justify-between hover:-translate-y-2 transition-transform duration-300">
-                        <div class="space-y-6">
-                            <div class="flex text-gold-shimmer">
-                                <span class="material-symbols-outlined"
-                                    style="font-variation-settings: 'FILL' 1;">star</span>
-                                <span class="material-symbols-outlined"
-                                    style="font-variation-settings: 'FILL' 1;">star</span>
-                                <span class="material-symbols-outlined"
-                                    style="font-variation-settings: 'FILL' 1;">star</span>
-                                <span class="material-symbols-outlined"
-                                    style="font-variation-settings: 'FILL' 1;">star</span>
-                                <span class="material-symbols-outlined"
-                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                </div>
+            </div>
+            <div class="hidden md:block">
+                <div
+                    class="bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md rounded-[3rem] p-8 md:p-16">
+                    <h2 class="font-headline-md text-headline-md text-center text-spruce-dark mb-10 md:mb-16">
+                        Co mówią nasi goście
+                    </h2>
+                    <div class="grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-8">
+                        <div
+                            class="bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md p-8 rounded-3xl flex flex-col justify-between transition-transform duration-300">
+                            <div class="space-y-6">
+                                <div class="flex text-gold-shimmer">
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                </div>
+                                <p class="font-body-md text-body-md text-spruce-dark/80 italic leading-relaxed">
+                                    "Spory apartament bo z trzema sypialniami. Bardzo duży ogród z grillem, taras ze
+                                    stolikiem i krzesłami. Kuchnia wyposażona we wszystko co potrzebne."
+                                </p>
                             </div>
-                            <p class="font-body-md text-body-md text-spruce-dark/80 italic leading-relaxed">
-                                "Czystość na najwyższym poziomie, bezkontaktowe zameldowanie i genialny kontakt z
-                                gospodarzem. Cisza, spokój i pełna prywatność."
-                            </p>
+                            <p class="font-label-lg text-label-lg text-spruce-dark mt-8 font-semibold">– Krzysztof</p>
                         </div>
-                        <p class="font-label-lg text-label-lg text-spruce-dark mt-8 font-semibold">– Anna</p>
-                    </div>
-                    <!-- Card 3 -->
-                    <div
-                        class="bg-white/40 p-8 rounded-3xl border border-white/50 flex flex-col justify-between hover:-translate-y-2 transition-transform duration-300">
-                        <div class="space-y-6">
-                            <div class="flex text-gold-shimmer">
-                                <span class="material-symbols-outlined"
-                                    style="font-variation-settings: 'FILL' 1;">star</span>
-                                <span class="material-symbols-outlined"
-                                    style="font-variation-settings: 'FILL' 1;">star</span>
-                                <span class="material-symbols-outlined"
-                                    style="font-variation-settings: 'FILL' 1;">star</span>
-                                <span class="material-symbols-outlined"
-                                    style="font-variation-settings: 'FILL' 1;">star</span>
-                                <span class="material-symbols-outlined"
-                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                        <div
+                            class="bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md p-8 rounded-3xl flex flex-col justify-between transition-transform duration-300">
+                            <div class="space-y-6">
+                                <div class="flex text-gold-shimmer">
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                </div>
+                                <p class="font-body-md text-body-md text-spruce-dark/80 italic leading-relaxed">
+                                    "Czystość na najwyższym poziomie, bezkontaktowe zameldowanie i genialny kontakt z
+                                    gospodarzem. Cisza, spokój i pełna prywatność."
+                                </p>
                             </div>
-                            <p class="font-body-md text-body-md text-spruce-dark/80 italic leading-relaxed">
-                                "Doskonałe miejsce dla rodzin z dziećmi oraz grup znajomych. Ogród robi ogromne
-                                wrażenie, a wnętrze jest bardzo przytulne i nowoczesne."
-                            </p>
+                            <p class="font-label-lg text-label-lg text-spruce-dark mt-8 font-semibold">– Anna</p>
                         </div>
-                        <p class="font-label-lg text-label-lg text-spruce-dark mt-8 font-semibold">– Michał</p>
+                        <div
+                            class="bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md p-8 rounded-3xl flex flex-col justify-between transition-transform duration-300">
+                            <div class="space-y-6">
+                                <div class="flex text-gold-shimmer">
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">star</span>
+                                </div>
+                                <p class="font-body-md text-body-md text-spruce-dark/80 italic leading-relaxed">
+                                    "Doskonałe miejsce dla rodzin z dziećmi oraz grup znajomych. Ogród robi ogromne
+                                    wrażenie, a wnętrze jest bardzo przytulne i nowoczesne."
+                                </p>
+                            </div>
+                            <p class="font-label-lg text-label-lg text-spruce-dark mt-8 font-semibold">– Michał</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
     <!-- Guidelines -->
-    <section class="py-20 px-margin-mobile md:px-margin-desktop relative z-10">
-        <div class="max-w-4xl mx-auto glass-panel rounded-[3rem] p-10 md:p-16">
+    <section class="py-20 md:px-margin-desktop relative z-10">
+        <div
+            class="max-w-4xl mx-auto bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md rounded-[3rem] p-10 md:p-16">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
                 <div class="space-y-8">
                     <h3 class="font-headline-md text-headline-md text-spruce-dark border-b border-spruce-dark/10 pb-6">
@@ -335,50 +495,67 @@
             </div>
         </div>
     </section>
+    <!-- Location -->
+    <section class="py-20 md:px-margin-desktop relative z-10" id="lokalizacja">
+        <div
+            class="max-w-4xl mx-auto bg-white/60 backdrop-blur-lg border border-white/30 shadow-xl md:bg-white/40 md:backdrop-blur-md rounded-[3rem] p-10 md:p-16 text-center space-y-6">
+            <h2 class="font-headline-md text-headline-md text-spruce-dark">
+                Lokalizacja: Lidzbark i Pojezierze Brodnickie
+            </h2>
+            <p class="font-body-lg text-body-lg text-spruce-dark/80">
+                Szukasz miejsca na weekend lub dłuższy urlop? Apartament Świerkowa – Lidzbark to apartament na
+                Pojezierzu
+                Brodnickim, który sprawdzi się jako baza wypadowa na spacery, wycieczki rowerowe i wypoczynek nad
+                okolicznymi jeziorami.
+            </p>
+        </div>
+    </section>
     <!-- Final CTA -->
-    <section class="py-section-gap px-margin-mobile md:px-margin-desktop relative z-10">
+    <section class="py-section-gap md:px-margin-desktop relative z-10">
         <div
             class="max-w-4xl mx-auto glass-dark rounded-[3rem] p-12 md:p-20 text-center border border-white/10 shadow-2xl overflow-hidden relative">
             <div
-                class="absolute inset-0 bg-[url('https://lh3.googleusercontent.com/aida-public/AB6AXuA6XZilniCTb4m4Lxu4THcMyIUTj5o3ucfYJINpPu0mRBe_iJmPJGLvUn3X5YKEz6xfQIga1A62RNb8XvWMrRr9sm3QdzyqHnZzXUY2imushTJBzIzWhDioIYi9xjPhMebOTE-8Zg92bbSmKF0dV9UT7HKjhpCLIx7orWyYiom8MYyEbJQyy4Q_ikTtwfSt1NXKXF-6WwRor5piA1iYsiqvt_qHkzz0DyeRGNTLVCv2HfKvi4BvpQk6FAbM6uqXUgKMwbXOYxgFtaI')] bg-cover bg-center opacity-10 mix-blend-overlay">
+                class="absolute inset-0 bg-[url('images/471975391.jpg')] bg-cover bg-center opacity-10 mix-blend-overlay">
             </div>
             <div class="relative z-10 space-y-8">
                 <h2
                     class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-white">
-                    Zarezerwuj swój wymarzony wypoczynek
+                    Zarezerwuj Apartament Świerkowa w Lidzbarku
                 </h2>
                 <p class="font-body-lg text-body-lg text-white/80 max-w-2xl mx-auto">
-                    Kliknij poniżej, aby sprawdzić wolne terminy w Apartamencie Świerkowa bezpośrednio w serwisie
-                    Booking.com i zagwarantować sobie najlepszą cenę.
+                    Kliknij poniżej, aby sprawdzić wolne terminy i zarezerwować bezpiecznie przez Booking.com.
                 </p>
                 <div class="pt-8">
                     <a class="inline-block bg-white/10 backdrop-blur-md border border-white/20 text-white font-label-lg text-label-lg px-12 py-5 rounded-full hover:bg-white hover:text-spruce-dark transition-all duration-300 shadow-xl font-bold text-lg hover:scale-105"
-                        href="https://www.booking.com/hotel/pl/swierkowa-27.pl.html" target="_blank">
-                        Zarezerwuj pobyt teraz
+                        href="https://www.booking.com/hotel/pl/swierkowa-27.pl.html" target="_blank"
+                        rel="noopener noreferrer">
+                        Zarezerwuj bezpiecznie przez Booking.com
                     </a>
                 </div>
             </div>
         </div>
     </section>
+    </main>
     <!-- Footer -->
     <footer class="glass-dark w-full py-12 relative z-10 mt-12 border-t border-white/10">
-        <div
-            class="flex flex-col md:flex-row justify-between items-center px-margin-desktop max-w-container-max mx-auto gap-8">
-            <div class="font-headline-md text-headline-md text-white/90 text-center md:text-left">
-                Apartament Świerkowa
-            </div>
-            <div class="flex flex-wrap justify-center gap-8">
-                <a class="font-label-sm text-label-sm text-white/60 hover:text-white transition-colors"
-                    href="#">Polityka Prywatności</a>
-                <a class="font-label-sm text-label-sm text-white/60 hover:text-white transition-colors"
-                    href="#">Regulamin</a>
-                <a class="font-label-sm text-label-sm text-white/60 hover:text-white transition-colors"
-                    href="#">Kontakt</a>
-                <a class="font-label-sm text-label-sm text-white/60 hover:text-white transition-colors"
-                    href="#">Lokalizacja</a>
-            </div>
-            <div class="font-body-md text-body-md text-white/40 text-center md:text-right text-sm">
-                © 2024 Apartament Świerkowa. Wszelkie prawa zastrzeżone.
+        <div class="max-w-container-max mx-auto px-0 md:px-margin-desktop">
+            <div class="grid gap-8 md:grid-cols-3 md:items-center">
+                <div class="font-headline-md text-headline-md text-white/90 text-center md:text-left">
+                    Apartament Świerkowa
+                </div>
+                <div class="flex flex-wrap justify-center gap-8">
+                    <a class="font-label-sm text-label-sm text-white/60 hover:text-white transition-colors"
+                        href="#">Polityka Prywatności</a>
+                    <a class="font-label-sm text-label-sm text-white/60 hover:text-white transition-colors"
+                        href="#">Regulamin</a>
+                    <a class="font-label-sm text-label-sm text-white/60 hover:text-white transition-colors"
+                        href="#">Kontakt</a>
+                    <a class="font-label-sm text-label-sm text-white/60 hover:text-white transition-colors"
+                        href="#lokalizacja">Lokalizacja</a>
+                </div>
+                <div class="font-body-md text-body-md text-white/40 text-center md:text-right text-sm">
+                    © 2026 Apartament Świerkowa. Wszelkie prawa zastrzeżone.
+                </div>
             </div>
         </div>
     </footer>
